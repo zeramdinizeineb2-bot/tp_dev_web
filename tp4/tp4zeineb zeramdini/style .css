@@ -1,0 +1,81 @@
+
+/* Question 2 : fond de la page */
+body {
+    background-image: url("parchemin2.jpg");
+}
+
+/* Questions 2 et 11 : titres h1 */
+h1 {
+    text-align: center;
+    background-color: red;
+    border: 2px dotted black;
+    font-size: 3.0em;
+    width: 75%;
+    margin: 0 auto 20px auto;
+    padding: 15px;
+}
+
+/* Question 2 : titres h2 */
+h2 {
+    color: blue;
+    background-color: goldenrod;
+}
+
+/* Question 2 : paragraphes */
+p {
+    text-align: justify;
+    text-indent: 16px;
+}
+
+/* Questions 3 et 6 : surlignage */
+.surligne {
+    background-color: yellow;
+}
+
+/* Question 4 : titre en majuscules */
+#html {
+    text-transform: uppercase;
+}
+
+/* Question 5 : portions de texte */
+span {
+    font-size: x-large;
+    color: red;
+}
+
+/* Question 7 : strong dans em dans p */
+p em strong {
+    text-decoration: underline;
+    font-family: Verdana;
+    color: green;
+}
+
+/* Question 8 : cadre des deux premiers paragraphes */
+#intro {
+    background-color: gray;
+    border: 2px solid black;
+    font-style: italic;
+    font-size: 0.5em;
+}
+
+/* Question 9 : liens non visités */
+a:link {
+    color: blue;
+}
+
+/* Question 9 : liens visités */
+a:visited {
+    color: green;
+}
+
+/* Question 9 : deuxième lien en italique */
+a[title="lien 2 CSS"] {
+    font-style: italic;
+}
+
+/* Question 10 : survol des éléments surlignés */
+.surligne:hover {
+    color: white;
+    background-color: black;
+    font-size: 2em;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title> changer couleur</title>
+    </head>
+    <body>
+        <form> 
+            couleur de fond :
+            <input type="text" id="c1" >
+            <br></br>
+            couleur d'arriere plan:
+            <input type="text" id="c2">
+            <br><br>
+            <input type="button" value ="changer couleur" onclick ="changer()">
+            <input type="button" value ="retablir" onclick ="retablir()">
+        </form>
+        <script>
+            function changer() {
+            var c1 = document.getElementById("c1").value;
+            var c2 = document.getElementById("c2").value;
+
+            document.body.style.color = c1;
+            document.body.style.backgroundColor = c2;
+        }
+          function retablir()
+        {
+            document.body.style.color = "black";
+            document.body.style.backgroundColor = "white";
+
+            document.getElementById("c1").value = "";
+            document.getElementById("c2").value = "";
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+        
